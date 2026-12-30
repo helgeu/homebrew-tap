@@ -16,6 +16,8 @@ cask "minimalttab" do
 
   app "MinimAltTab.app"
 
+  uninstall quit: "io.github.helgeu.minimalttab"
+
   zap trash: [
     "~/Library/Preferences/io.github.helgeu.minimalttab.plist",
     "~/Library/Saved Application State/io.github.helgeu.minimalttab.savedState",
