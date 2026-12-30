@@ -4,7 +4,7 @@ cask "minimalttab" do
 
   url "https://github.com/helgeu/minimalttab/releases/download/v#{version}/MinimAltTab-#{version}.dmg"
   name "MinimAltTab"
-  desc "Minimal window switcher for macOS (Option+Tab)"
+  desc "Minimal window switcher on Option+Tab"
   homepage "https://github.com/helgeu/minimalttab"
 
   livecheck do
