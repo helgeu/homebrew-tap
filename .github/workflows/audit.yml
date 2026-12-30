@@ -1,0 +1,32 @@
+name: audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: macos-latest
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_INSTALL_FROM_API: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tap this repository from the checkout
+        run: |
+          brew tap --force helgeu/tap "$GITHUB_WORKSPACE"
+          brew trust --tap helgeu/tap
+
+      - name: Style
+        run: brew style --cask helgeu/tap/minimalttab
+
+      - name: Audit
+        run: brew audit --cask --strict --new --online helgeu/tap/minimalttab
+
+      - name: Fetch
+        run: brew fetch --cask helgeu/tap/minimalttab
