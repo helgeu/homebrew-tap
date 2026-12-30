@@ -26,6 +26,12 @@ jobs:
         run: brew style --cask helgeu/tap/minimalttab
 
       - name: Audit
+        run: brew audit --cask --strict --online helgeu/tap/minimalttab
+
+      # --new adds the notability check for homebrew/cask. A personal tap does
+      # not need it, so this step reports only.
+      - name: Audit as a new cask (informational)
+        continue-on-error: true
         run: brew audit --cask --strict --new --online helgeu/tap/minimalttab
 
       - name: Fetch
