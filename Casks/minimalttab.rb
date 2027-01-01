@@ -1,6 +1,6 @@
 cask "minimalttab" do
-  version "0.3.0"
-  sha256 "ab31dc7d5bd09ce998f24da6c3260cd60dc84f6b6cc9cd43d76660a3c93d47f4"
+  version "0.3.1"
+  sha256 "cc30bb79b6feab3e7f40a919d9caab03d68c8cc7e13e8af456f35f56728f3c5d"
 
   url "https://github.com/helgeu/minimalttab/releases/download/v#{version}/MinimAltTab-#{version}.dmg"
   name "MinimAltTab"
