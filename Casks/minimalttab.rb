@@ -1,6 +1,6 @@
 cask "minimalttab" do
-  version "0.2.0"
-  sha256 "a0426df3a03f3973d3a327ecc39982191d8a3d7372c15dcaec22a6756ee621be"
+  version "0.3.0"
+  sha256 "ab31dc7d5bd09ce998f24da6c3260cd60dc84f6b6cc9cd43d76660a3c93d47f4"
 
   url "https://github.com/helgeu/minimalttab/releases/download/v#{version}/MinimAltTab-#{version}.dmg"
   name "MinimAltTab"
@@ -12,6 +12,7 @@ cask "minimalttab" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "MinimAltTab.app"
